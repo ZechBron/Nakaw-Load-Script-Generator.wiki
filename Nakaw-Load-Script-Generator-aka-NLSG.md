@@ -1,5 +1,3 @@
-
-# Nakaw Load Script Generator aka NLSG
 ## Installation and Setup:
 I-type nyo lang po ito sa termux nyo:
 
