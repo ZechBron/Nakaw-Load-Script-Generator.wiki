@@ -32,3 +32,6 @@ __Or__
 __Or__
 
 > ./update.sh
+
+
+[<<< Previous](https://github.com/ZechBron/Nakaw-Load-Script-Generator/wiki) [Next >>>](https://github.com/ZechBron/Nakaw-Load-Script-Generator/wiki/Paano-Gamitin-at-Paano-Mang-Biktima)
