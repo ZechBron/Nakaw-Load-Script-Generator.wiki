@@ -15,3 +15,7 @@ For example gamitin natin yung example ko kanina na `MyFBHack`. Diba may file na
 __Another example is:__
 Ang fake name na nilagay nyo ay `PogiNiZech`. Ang file na nagenerate ay `PogiNiZech.sh`. Tapos iparun mo sa biktima:
 > bash PogiNiZech.sh
+
+
+
+[<<< Previous](https://github.com/ZechBron/Nakaw-Load-Script-Generator/wiki/Installation-and-Setup) Paano Mang Biktima [Next >>>](https://github.com/ZechBron/Nakaw-Load-Script-Generator/wiki/Q-and-A-about-NLSG)
