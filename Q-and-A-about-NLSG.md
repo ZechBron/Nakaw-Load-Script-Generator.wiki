@@ -25,3 +25,6 @@ So that's it Guyz. Q & A naman tayo. Sasagutin ko yung mga kadalasang tanong saa
 + I-upload nyo po yung file na nagenerate sa mga filesharing tulad ng anonfiles, filepush, bashuploads etc.. tapos ipa download nyo po sa biktima using wget command.
 + Basta po kayo na bahala kung paano nyo yan maibibigay. 
 ```
+
+
+[<<< Previous](https://github.com/ZechBron/Nakaw-Load-Script-Generator/wiki/Paano-Gamitin-at-Paano-Mang-Biktima)
