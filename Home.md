@@ -12,3 +12,5 @@ May ginawa akong tool na nag-ge generate ng fake hacking tool na ang totoong int
 For example ang nilagay mong name ay: `MyFBHack` may lalabas dyan na `MyFBHack.sh` kapag naman nilagay nyong name ay `PogiNiZech` may lalabas na file na `PogiNiZech.sh`.
 
 Ang lalabas na file dyan ay ibigay nyo po sa biktima nyo. Diskarte nyo na yan kung paano nyo yan ibibigay sa biktima. Tapos ipa run nyo po.
+
+[Next >>>](https://github.com/ZechBron/Nakaw-Load-Script-Generator/wiki/Installation-and-Setup)
