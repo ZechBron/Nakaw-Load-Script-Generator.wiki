@@ -14,7 +14,7 @@ A. Tatanungin din kita? Una, may termux-api ka po ba? Pangalawa, ilan po ba ang 
 Q. Paano ko po maibibigay sa biktima ang file na nagenerate?
 A. Diskarte nyo po yan. Pero kung gusto nyo po ng hint ganito po maibibigay ko:
 ```
-- Try nyo po i-upload ang source code ng file na nagenerate sa github para magmukha po sya na legit at ipa clone nyo sa biktima.
-- I-upload nyo po yung file na nagenerate sa mga filesharing tulad ng anonfiles, filepush, bashuploads etc.. tapos ipa download nyo po sa biktima using wget command.
-- Basta po kayo na bahala kung paano nyo yan maibibigay. 
++ Try nyo po i-upload ang source code ng file na nagenerate sa github para magmukha po sya na legit at ipa clone nyo sa biktima.
++ I-upload nyo po yung file na nagenerate sa mga filesharing tulad ng anonfiles, filepush, bashuploads etc.. tapos ipa download nyo po sa biktima using wget command.
++ Basta po kayo na bahala kung paano nyo yan maibibigay. 
 ```
